@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Charan Portfolio</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Segoe UI',sans-serif;
+background:linear-gradient(135deg,#a8e6cf,#dcedc1);
+color:#333;
+}
+
+header{
+background:rgba(44,62,80,0.9);
+color:white;
+padding:60px 20px;
+text-align:center;
+border-radius:0 0 30px 30px;
+}
+
+header h1{
+font-size:2.5rem;
+margin-bottom:10px;
+}
+
+nav{
+background:rgba(52,73,94,0.9);
+padding:12px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#f39c12;
+}
+
+section{
+padding:50px 20px;
+max-width:900px;
+margin:auto;
+}
+
+section h2{
+margin-bottom:20px;
+border-bottom:2px solid #ddd;
+display:inline-block;
+padding-bottom:5px;
+}
+
+.skills-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+gap:15px;
+}
+
+.skill-card{
+background:#f39c12;
+color:white;
+padding:12px;
+border-radius:10px;
+text-align:center;
+font-weight:bold;
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+.skill-card i{
+font-size:20px;
+margin-bottom:5px;
+}
+
+.soft-skills .skill-card{
+background:#27ae60;
+}
+
+.project{
+background:white;
+padding:20px;
+margin-bottom:20px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.education{
+background:white;
+padding:30px;
+border-radius:10px;
+}
+
+.edu-card{
+display:flex;
+align-items:center;
+background:#f4f6f7;
+margin:15px 0;
+padding:15px;
+border-radius:8px;
+}
+
+.edu-card i{
+font-size:25px;
+margin-right:15px;
+color:#f39c12;
+}
+
+#resume a{
+padding:12px 20px;
+background:#27ae60;
+color:white;
+text-decoration:none;
+border-radius:8px;
+font-weight:bold;
+}
+
+.contact-list{
+list-style:none;
+}
+
+.contact-list li{
+margin:10px 0;
+display:flex;
+align-items:center;
+}
+
+.contact-list i{
+margin-right:10px;
+color:#f39c12;
+}
+
+footer{
+background:rgba(44,62,80,0.9);
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>M Charan</h1>
+<p>Python Developer | Machine Learning Enthusiast</p>
+
+</header>
+
+<nav>
+
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#education">Education</a>
+<a href="#resume">Resume</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<p>
+Motivated Computer Science graduate with strong knowledge in Python, SQL and Machine Learning.
+Experienced in developing projects like Air Quality Forecasting and Digit Image Recognition.
+Passionate about data analysis, machine learning, and solving real-world problems.
+</p>
+
+</section>
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<h3>Technical Skills</h3>
+
+<div class="skills-grid">
+
+<div class="skill-card"><i class="fa-brands fa-python"></i>Python</div>
+<div class="skill-card"><i class="fa-solid fa-database"></i>SQL</div>
+<div class="skill-card"><i class="fa-brands fa-html5"></i>HTML</div>
+<div class="skill-card"><i class="fa-brands fa-css3-alt"></i>CSS</div>
+<div class="skill-card"><i class="fa-brands fa-js"></i>JavaScript</div>
+<div class="skill-card"><i class="fa-brands fa-github"></i>GitHub</div>
+<div class="skill-card"><i class="fa-solid fa-chart-line"></i>Machine Learning</div>
+
+</div>
+
+<h3 style="margin-top:30px;">Soft Skills</h3>
+
+<div class="skills-grid soft-skills">
+
+<div class="skill-card"><i class="fa-solid fa-lightbulb"></i>Problem Solving</div>
+<div class="skill-card"><i class="fa-solid fa-comments"></i>Communication</div>
+<div class="skill-card"><i class="fa-solid fa-people-group"></i>Team Work</div>
+<div class="skill-card"><i class="fa-solid fa-brain"></i>Analytical Thinking</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="project">
+
+<h3>AQI Forecasting System</h3>
+
+<p>
+Developed a machine learning model to predict air quality using Python,
+Pandas, NumPy, Scikit-learn and Streamlit.
+</p>
+
+<p>
+<a href="https://github.com/charanmuralimohan-source" target="_blank">
+View on GitHub
+</a>
+</p>
+
+</div>
+
+<div class="project">
+
+<h3>Digit Image Recognition using ANN</h3>
+
+<p>
+Built an Artificial Neural Network model using TensorFlow to classify handwritten
+digits from the MNIST dataset.
+</p>
+
+<p>
+<a href="https://github.com/charanmuralimohan-source" target="_blank">
+View on GitHub
+</a>
+</p>
+
+</div>
+
+</section>
+
+<section id="education" class="education">
+
+<h2>Education</h2>
+
+<div class="edu-card">
+
+<i class="fa-solid fa-graduation-cap"></i>
+
+<div>
+
+<h3>B.Tech CSE (AI & ML)</h3>
+
+<p>Sri Venkateshwara College of Engineering and Technology</p>
+
+<p>2023 – 2026 | CGPA: 6.1</p>
+
+</div>
+
+</div>
+
+<div class="edu-card">
+
+<i class="fa-solid fa-book-open"></i>
+
+<div>
+
+<h3>Diploma – Electronics Communication Engineering</h3>
+
+<p>VEMU Institute of Engineering and Technology</p>
+
+<p>2019 – 2021 | 66.67%</p>
+
+</div>
+
+</div>
+
+<div class="edu-card">
+
+<i class="fa-solid fa-school"></i>
+
+<div>
+
+<h3>Class X</h3>
+
+<p>ZP High School, Doddipalli</p>
+
+<p>CGPA: 8.3</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="resume">
+
+<h2>Resume</h2>
+
+<p>You can view my resume below</p>
+
+<br>
+
+<a href="resume.pdf" target="_blank">View Resume</a>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<ul class="contact-list">
+
+<li>
+<i class="fa-solid fa-envelope"></i>
+<a href="mailto:charanmuralimohan@gmail.com">
+charanmuralimohan@gmail.com
+</a>
+</li>
+
+<li>
+<i class="fa-solid fa-phone"></i>
+<a href="tel:7207563118">
+7207563118
+</a>
+</li>
+
+<li>
+<i class="fa-brands fa-linkedin"></i>
+<a href="https://www.linkedin.com/in/charan-naidu-9586b332b" target="_blank">
+LinkedIn
+</a>
+</li>
+
+<li>
+<i class="fa-brands fa-github"></i>
+<a href="https://github.com/charanmuralimohan-source" target="_blank">
+GitHub
+</a>
+</li>
+
+</ul>
+
+</section>
+
+<footer>
+
+<p>© 2026 M Charan | Portfolio</p>
+
+</footer>
+
+</body>
+</html>
